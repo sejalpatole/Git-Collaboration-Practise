@@ -1,6 +1,6 @@
 User Profile
 
 Name: Demo User
-Role: Intern
+Role:  AI/ML Intern
 Department: AI Team
 Location: Pune
