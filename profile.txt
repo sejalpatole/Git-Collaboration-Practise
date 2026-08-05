@@ -2,5 +2,6 @@ User Profile
 
 Name: Demo User
 Role: Software Engineer Intern
+Role:  AI/ML Intern
 Department: AI Team
 Location: Pune
