@@ -1,6 +1,13 @@
 User Profile
 
 Name: Demo User
-Role: Intern
+Role: Software Engineer Intern
+Role:  AI/ML Intern
 Department: AI Team
 Location: Pune
+Skills:
+- Python
+- FastAPI
+- Git
+
+Git Practice Complete
