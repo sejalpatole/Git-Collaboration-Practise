@@ -1,9 +1,5 @@
 # Git-Collaboration-Practise
 
-# Git & GitHub Training - Day 3
-
-## 📅 Date
-05 August 2026
 
 ## 🎯 Objective
 To gain hands-on experience with advanced Git commands and understand real-world team collaboration workflows used in software development.
